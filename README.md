@@ -87,6 +87,12 @@ Build requirements vary by operating system. The native build uses the Rust tool
 
 Detailed, verified build instructions will be maintained in the repository as the source and release workflows are published.
 
+## 🔗 Project links
+
+- [GitHub Repository](https://github.com/muzel7024-netizen/RustyCut)
+- [Report a Bug](https://github.com/muzel7024-netizen/RustyCut/issues)
+- [Releases](https://github.com/muzel7024-netizen/RustyCut/releases)
+
 ## 🤝 Contributing
 
 Bug reports, ideas, documentation improvements, and code contributions are welcome.
