@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="112" viewBox="0 0 440 112" role="img" aria-label="AUTOMATION READY: MCP · JSON-RPC · CLI">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191725"/><stop offset="1" stop-color="#08080e"/></linearGradient><linearGradient id="glow"><stop stop-color="#b9a8ff"/><stop offset="1" stop-color="#f6f3ff"/></linearGradient></defs>
+<rect x="2" y="2" width="436" height="108" rx="22" fill="url(#bg)" stroke="#8e7bc8" stroke-width="2"/>
+<image href="../branding/rustycut-logo.png" x="14" y="14" width="84" height="84" preserveAspectRatio="xMidYMid meet"/>
+<text x="116" y="48" fill="url(#glow)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="800" letter-spacing="1">AUTOMATION READY</text>
+<text x="116" y="77" fill="#c7c1d8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">MCP · JSON-RPC · CLI</text>
+</svg>
